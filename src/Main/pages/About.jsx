@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import '../../Components/Main.css';
 
 export function About(){
@@ -72,7 +73,7 @@ export function About(){
                 <section className="section-cta">
                     <h2>Ready to Book Your Perfect Stay?</h2>
                     <p>Start exploring our rooms and make your reservation today!</p>
-                    <a href="/click" className="btn-cta">Browse Rooms</a>
+                    <Link to="/clic" className="btn-cta">Browse Rooms</Link>
                 </section>
             </div>
         </div>
