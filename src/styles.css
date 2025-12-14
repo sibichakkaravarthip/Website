@@ -504,36 +504,3 @@ html, body {
    RESPONSIVE STYLES
    ============================================ */
 
-@media (max-width: 640px) {
-  .rb-page {
-    padding: 16px 12px;
-  }
-
-  .rb-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-  }
-
-  .rb-title {
-    font-size: 24px;
-  }
-
-  .rb-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-
-  .rb-card img {
-    height: 160px;
-  }
-
-  .rb-modal {
-    padding: 20px;
-    max-width: 95%;
-  }
-
-  .rb-modal-head {
-    flex-direction: column;
-  }
-}
